@@ -22,7 +22,8 @@
   "files": [
     "index.ts",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "assets/benchmark.png"
   ],
   "scripts": {
     "clean": "echo 'nothing to clean'",

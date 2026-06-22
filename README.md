@@ -21,6 +21,12 @@ then uses its default).
 Context windows match Sakana's published model catalog. Max-output values are
 not published in the catalog; the values above are conservative defaults.
 
+## Benchmarks
+
+See the official [benchmark comparison on Sakana's models page](https://console.sakana.ai/models) — Fugu and Fugu Ultra vs. other frontier models across coding, reasoning, scientific, and agentic suites.
+
+![Sakana Fugu benchmark comparison](assets/benchmark.png)
+
 ## Usage
 
 Set your Sakana API key:
