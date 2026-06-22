@@ -35,20 +35,30 @@ Load once for testing (run from the repo root):
 pi -e . --provider sakana --model fugu-ultra
 ```
 
-Install as a local Pi package (run from the repo root):
+Install from npm:
+
+```bash
+pi install npm:pi-sakana-provider
+```
+
+Or install from a local checkout (run from the repo root):
 
 ```bash
 pi install .
 ```
 
-Or add the package path to `~/.pi/agent/settings.json` (relative to that file,
-or an absolute path):
+Or add the package to `~/.pi/agent/settings.json` (the npm name, or a path
+relative to that file / an absolute path):
 
 ```json
 {
-  "packages": ["path/to/pi-sakana-provider"],
+  "packages": ["pi-sakana-provider"],
   "defaultProvider": "sakana",
   "defaultModel": "fugu-ultra",
   "defaultThinkingLevel": "xhigh"
 }
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).

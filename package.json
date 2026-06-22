@@ -1,14 +1,28 @@
 {
   "name": "pi-sakana-provider",
   "version": "0.1.0",
-  "private": true,
   "description": "Sakana AI custom provider for Pi.",
+  "license": "MIT",
+  "author": "Jabbslad",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jabbslad/pi-sakana-provider.git"
+  },
+  "homepage": "https://github.com/Jabbslad/pi-sakana-provider#readme",
+  "bugs": {
+    "url": "https://github.com/Jabbslad/pi-sakana-provider/issues"
+  },
   "type": "module",
   "keywords": [
     "pi-package",
     "pi-extension",
     "sakana",
     "sakana-ai"
+  ],
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "clean": "echo 'nothing to clean'",
