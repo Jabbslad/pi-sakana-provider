@@ -29,23 +29,24 @@ Set your Sakana API key:
 export SAKANA_API_KEY=...
 ```
 
-Load once for testing:
+Load once for testing (run from the repo root):
 
 ```bash
 pi -e . --provider sakana --model fugu-ultra
 ```
 
-Install as a local Pi package:
+Install as a local Pi package (run from the repo root):
 
 ```bash
 pi install .
 ```
 
-Or add the package path to `~/.pi/agent/settings.json`:
+Or add the package path to `~/.pi/agent/settings.json` (relative to that file,
+or an absolute path):
 
 ```json
 {
-  "packages": ["../../dev/pi-sakana-provider"],
+  "packages": ["path/to/pi-sakana-provider"],
   "defaultProvider": "sakana",
   "defaultModel": "fugu-ultra",
   "defaultThinkingLevel": "xhigh"
